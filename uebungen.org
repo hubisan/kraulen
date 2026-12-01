@@ -1,0 +1,120 @@
+#+title: Übungen und Lehrvideos
+
+Umfang als Richtwert. Bei unsicherer Atmung nur standtief oder am erreichbaren Rand üben. Keine Atemanhalteübungen. Die verlinkten Videos oder Videoseiten zeigen teilweise verwandte Varianten; die Beschreibung hier ist massgebend.
+
+* Eingewöhnen und Ausklang
+:PROPERTIES:
+:CUSTOM_ID: eingewoehnen
+:END:
+- Durchführung: Locker im standtiefen Wasser gehen, Arme bewegen, Gesicht benetzen.
+- Umfang und Fehlerkorrektur: 2–4 Min.; ruhig atmen.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=cwPat7DLmyg][Anleitung]]
+
+* Atmung im Stehen
+:PROPERTIES:
+:CUSTOM_ID: atem-stehen
+:END:
+- Durchführung: Gesicht eintauchen, locker ausatmen, mit Schulter seitlich drehen und kurz einatmen. Beide Seiten.
+- Umfang und Fehlerkorrektur: 2 × 10; Kopf nicht heben.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=OdCtZLFZmxQ][Anleitung]]
+
+* Gleiten
+:PROPERTIES:
+:CUSTOM_ID: gleiten
+:END:
+- Durchführung: Sanft abstossen, Arme bequem vorstrecken, Blick unten, rechtzeitig aufstehen oder atmen.
+- Umfang und Fehlerkorrektur: 4 kurze Versuche; kein Hohlkreuz.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=cwPat7DLmyg][Anleitung]]
+
+* Beinschlag mit Brett
+:PROPERTIES:
+:CUSTOM_ID: beine-brett
+:END:
+- Durchführung: Brett locker vorn halten, Gesicht ins Wasser, kleine Schläge aus der Hüfte, regelmässig Luft holen.
+- Umfang und Fehlerkorrektur: 4 × 10–25 m; nicht auf Brett drücken.
+- Video oder Videoseite: [[https://www.usms.org/fitness-and-training/guides/freestyle/kick][Anleitung]]
+
+* Beinschlag ohne Brett
+:PROPERTIES:
+:CUSTOM_ID: beine-ohne
+:END:
+- Durchführung: Arme vorn oder seitlich, kleine Schläge, zum Atmen drehen oder im flachen Bereich aufstehen.
+- Umfang und Fehlerkorrektur: 4 × 5–15 m; nicht kräftig treten.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=cwPat7DLmyg][Anleitung]]
+
+* Armzug im Stehen
+:PROPERTIES:
+:CUSTOM_ID: arm-stehen
+:END:
+- Durchführung: Leicht vorbeugen, mit einem Arm Wasser nach hinten bewegen, locker zurückführen, zur Zugseite atmen.
+- Umfang und Fehlerkorrektur: 2 × 8 je Seite; Handgelenk neutral.
+- Video oder Videoseite: [[https://www.swimming.org/justswim/improving-your-breathing-in-front-crawl/][Anleitung]]
+
+* Beinschlag mit Seitenatmung
+:PROPERTIES:
+:CUSTOM_ID: seitenatmung
+:END:
+- Durchführung: Ein Arm vorne, anderer an Hüfte. Gesicht nach unten, ausatmen, mit Rumpf und Kopf seitlich einatmen.
+- Umfang und Fehlerkorrektur: 4 × 5–15 m; Kopf nicht heben.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=OdCtZLFZmxQ][Anleitung]]
+
+* Einarmig mit Brett
+:PROPERTIES:
+:CUSTOM_ID: einarmig
+:END:
+- Durchführung: Eine Hand hält Brett, andere zieht und kehrt zurück. Zur Zugseite atmen, Seiten wechseln.
+- Umfang und Fehlerkorrektur: 4 × 5–15 m; Brett nicht herunterdrücken.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=OdCtZLFZmxQ][Anleitung]]
+
+* Abschlagschwimmen
+:PROPERTIES:
+:CUSTOM_ID: abschlag
+:END:
+- Durchführung: Abwechselnd einen Armzug ausführen, andere Hand wartet vorne, optional am Brett.
+- Umfang und Fehlerkorrektur: 4 × 25 m; Wartephase nicht in normales Kraulen übernehmen.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=UPOZidhYrlw][Anleitung]]
+
+* Kraulen mit Auftriebskörper
+:PROPERTIES:
+:CUSTOM_ID: auftrieb
+:END:
+- Durchführung: Auftriebskörper zwischen Oberschenkel, Beine entspannen, normaler Armzug und Seitenatmung.
+- Umfang und Fehlerkorrektur: 2–4 × 25 m; nicht kräftiger ziehen.
+- Video oder Videoseite: [[https://www.usms.org/fitness-and-training/guides/freestyle][Anleitung]]
+
+* Seitenwechsel
+:PROPERTIES:
+:CUSTOM_ID: wechsel
+:END:
+- Durchführung: Ein Arm vorne, anderer hinten, wenige Beinschläge, mit Armzug zur anderen Seite drehen. Atmen nach Bedarf.
+- Umfang und Fehlerkorrektur: 4 × 10–25 m; keine feste Atemhaltezeit.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=cwPat7DLmyg][Anleitung]]
+
+* Vollständiges Kraulen
+:PROPERTIES:
+:CUSTOM_ID: kraulen
+:END:
+- Durchführung: Abwechselnde Armzüge, kleiner Beinschlag, Blick unten, alle zwei Züge zur angenehmeren Seite atmen.
+- Umfang und Fehlerkorrektur: 4 × 5–25 m; bei Luftnot sicher unterbrechen.
+- Video oder Videoseite: [[https://www.youtube.com/watch?v=OdCtZLFZmxQ][Anleitung]]
+
+* Faustschwimmen (später)
+:PROPERTIES:
+:CUSTOM_ID: faust
+:END:
+- Durchführung: Wenige Züge mit locker geschlossener Hand, dann Hand öffnen; Unterarm als Antriebsfläche wahrnehmen.
+- Umfang und Fehlerkorrektur: 4 × 25 m im Wechsel; nicht kräftiger ziehen.
+- Video oder Videoseite: [[https://www.usms.org/fitness-and-training/guides/freestyle][Anleitung]]
+
+* Ruhige Kraulserien (später)
+:PROPERTIES:
+:CUSTOM_ID: ausdauer
+:END:
+- Durchführung: Gleichmässige Abschnitte mit Pausen, später verlängern. Ein Technikmerkmal pro Serie.
+- Umfang und Fehlerkorrektur: 4 × 25–100 m; nur bei ruhiger Atmung steigern.
+- Video oder Videoseite: [[https://www.usms.org/fitness-and-training/guides/freestyle][Anleitung]]
+
+* Weitere deutschsprachige Lehrvideos
+- [[https://schwimmschulestaubli.ch/lehrvideos/][Schwimmschule Staubli]]
+- [[https://pushing-limits.de/sport/schwimmen/video-tutorial-kraulschwimmen-lernen-schritt-fuer-schritt-besser-werden/][Wasserlage, Beinschlag, Armzug]]
+- [[https://www.youtube.com/watch?v=z6CDHmJnsvc][Atmung, Wasserlage und Beinschlag koordinieren]]
