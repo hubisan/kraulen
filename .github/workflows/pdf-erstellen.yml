@@ -1,0 +1,29 @@
+name: Trainingsblatt erstellen
+on:
+  push:
+    paths:
+      - naechstes-training.org
+      - 'druck/**'
+      - 'skripte/**'
+      - '.github/workflows/pdf-erstellen.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: '0.13.1'
+      - run: python3 skripte/druck.py
+      - run: typst compile --root . druck/naechstes-training.typ druck/naechstes-training.pdf
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          test "$(pdfinfo druck/naechstes-training.pdf | awk '/^Pages:/ {print $2}')" = 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: naechstes-training
+          path: druck/naechstes-training.pdf
