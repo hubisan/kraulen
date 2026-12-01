@@ -11,3 +11,5 @@
 - Änderungen nach Initialisierung über eigenen Zweig und Pull Request zur Prüfung vorlegen; nicht ungefragt zusammenführen.
 
 - Bei jeder Änderung von naechstes-training.org das PDF in druck/naechstes-training.pdf neu erzeugen, auf genau eine A4-Seite und Lesbarkeit prüfen und im selben Pull Request einchecken. Typst bevorzugen; falls nicht verfügbar, PDF mit Python erzeugen. Keine GitHub Actions erforderlich. Falls PDF-Erstellung oder Upload scheitert, offen melden und nicht als erledigt ausgeben.
+
+- Übungen nach Becken gruppieren: standtiefe Übungen zuerst, dann höchstens ein Wechsel. Bei unsicherer Atmung im standtiefen Bereich bleiben. Kein separates Eingewöhnen nötig, wenn die ersten Übungen diesen Zweck erfüllen.
