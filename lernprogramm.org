@@ -1,0 +1,33 @@
+#+title: Kraulen lernen – vom Einstieg zum Langstreckenschwimmen
+
+* Ziel und Rahmen
+Wiedereinstieg mit Schwerpunkt Atmung. Ein Besuch pro Woche, Ausfälle sind normal. Kein Abschlussdatum. 25-m-Becken, maximal 60 Minuten inklusive Pausen. Endziel: 60 Minuten entspannt ohne Unterbruch; später Geschwindigkeit. Regelbetrieb nach Zielerreichung: 5 Minuten Einschwimmen, 50 Minuten Kraulen, 5 Minuten Ausschwimmen. Zieltest ausnahmsweise mit zusätzlicher Zeit.
+* Stufen
+Die Kriterien sind Richtwerte, keine Fristen. Erst weitergehen, wenn die Bewegung ruhig, kontrolliert und verträglich gelingt.
+| Stufe | Schwerpunkt | Aufstiegskriterium |
+|-
+| 0 | Standortbestimmung | Ausgangslage und Atemprobleme erfasst |
+| 1 | Wasserlage und Atmung | 10 ruhige Atemzyklen im Stehen; kurze Gleitversuche |
+| 2 | Beinschlag und Drehung | 4 kurze kontrollierte Versuche mit Seitenatmung |
+| 3 | Armzug und Koordination | 25 m mit regelmässiger Atmung |
+| 4 | Atemrhythmus | 50 m ohne Unterbruch |
+| 5 | Entspanntes Kraulen | 100 m ohne Unterbruch |
+| 6 | Kraft sparen | 250 m ohne Unterbruch |
+| 7 | Grundausdauer | 500 m ohne Unterbruch |
+| 8 | Langstrecke | 1'000 m ohne Unterbruch |
+| 9 | Dauerschwimmen | 30 Minuten ruhig |
+| 10 | Dauerschwimmen | 45 Minuten ruhig |
+| 11 | Dauerschwimmen | 60 Minuten ruhig |
+| 12 | Geschwindigkeit | Später definieren |
+
+* Vorgehen
+- Stufen 0–3: kurze Technikabschnitte, häufige Pausen, Übertragung ins vollständige Kraulen.
+- Stufen 4–6: kurze Serien von 25–100 m, dann einzelne längere Abschnitte.
+- Stufen 7–11: längsten Abschnitt schrittweise verlängern, Technikblöcke beibehalten. Zeitstufen und Distanzstufen dürfen sich überschneiden.
+- Stufe 12: erst nach stabiler Ausdauer; später Intervalle und Tempo entwickeln.
+- Anstrengung zunächst etwa 2–4 von 10. Vor der nächsten Wiederholung Atem beruhigen.
+- Bei Ausfall keine Einheiten nachholen. Nach längerer Pause mit leichterem Umfang beginnen; bei schlechter Technik oder Beschwerden zurückstufen.
+- Brustschwimmen vorerst auslassen; später optional bis 15 Minuten, sofern verträglich.
+
+* Nächster Schritt
+[[file:naechstes-training.org][Konkretes Training]] absolvieren, dann [[file:trainingsjournal.org][Rückmeldung]] dokumentieren. Übungen: [[file:uebungen.org][Katalog]], Grundlagen: [[file:technik.org][Technik]].

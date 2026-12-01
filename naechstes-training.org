@@ -1,0 +1,23 @@
+#+title: Training 01 – Standortbestimmung und Atmung
+
+* Ziel
+Ruhig unter Wasser ausatmen, seitlich Luft holen und erste kurze Kraulversuche. Kein Leistungstest bis zur Erschöpfung. 25-m-Becken; kurze Versuche nur dort, wo sicher aufgestanden oder der Rand erreicht werden kann.
+
+* Ablauf
+| Min. | Übung | Umfang | Hinweis |
+|-
+| 5 | [[file:uebungen.org::#eingewoehnen][Eingewöhnen]] | 2–4 Min. | Locker im Wasser bewegen |
+| 8 | [[file:uebungen.org::#atem-stehen][Atmung im Stehen]] | 2 × 10 | Blasen, kurz seitlich einatmen |
+| 6 | [[file:uebungen.org::#gleiten][Gleiten]] | 4 × kurz | Sanft abstossen, Blick unten |
+| 7 | [[file:uebungen.org::#beine-brett][Beine mit Brett]] | 4 × 10–25 m | Kleine lockere Schläge |
+| 6 | [[file:uebungen.org::#arm-stehen][Armzug im Stehen]] | 2 × 8 je Seite | Arm und Atem koordinieren |
+| 8 | [[file:uebungen.org::#seitenatmung][Beine mit Seitenatmung]] | 4 × 5–15 m | Je Seite 2; Kopf nicht heben |
+| 8 | [[file:uebungen.org::#einarmig][Einarmig mit Brett]] | 4 × 5–15 m | Zur Zugseite atmen |
+| 8 | [[file:uebungen.org::#kraulen][Kraulversuche]] | 4 × 5–25 m | Alle 2 Züge atmen, locker |
+| 4 | [[file:uebungen.org::#eingewoehnen][Ausklang]] | 2–4 Min. | Locker bewegen, erholen |
+
+* Anpassung
+Zeitbudgets inklusive Pausen, total 60 Minuten. 20–40 Sekunden Pause oder länger bis die Atmung ruhig ist. Bei schwieriger Seitenatmung zurück ins standtiefe Wasser. Keine Strecke erzwingen; bei Beschwerden stoppen.
+
+* Erfolgskriterien
+10 ruhige Atemzyklen im Stehen; bevorzugte Atemseite und längste sichere Kraulstrecke feststellen. Rückmeldung: Dauer, Übungen, Atmung, längste Strecke, Anstrengung und nächste Schwerpunkte.

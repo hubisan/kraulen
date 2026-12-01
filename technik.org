@@ -1,0 +1,19 @@
+#+title: Technikgrundlagen
+
+* Wasserlage
+Blick nach unten, Nacken neutral, Körper lang ohne Hohlkreuz zu erzwingen. Kopf nicht zum Atmen anheben. Bei sinkenden Beinen zunächst Kopfhaltung und Tempo prüfen.
+* Atmung
+Unter Wasser locker ausatmen, seitlich kurz durch den Mund einatmen. Schulter und Rumpf drehen gemeinsam; ein Brillenglas darf im Wasser bleiben. Kopf zurückdrehen bevor die Hand wieder eintaucht. Anfangs alle zwei Armzüge zur angenehmeren Seite; andere Seite separat üben. Kein erzwungener Dreier-Rhythmus.
+* Beinschlag
+Kleine lockere Bewegungen aus der Hüfte, Knie dürfen leicht nachgeben, Fussgelenke entspannt. Nicht kräftig aus dem Knie treten. Später sparsamen Zweierbeinschlag erproben, nicht erzwingen.
+* Armzug
+Hand etwa schulterbreit eintauchen, nach vorne verlängern ohne Überstrecken. Wasser mit Hand und Unterarm nach hinten bewegen. Handgelenk neutral, Rückführung locker. Nicht über die Mittellinie greifen.
+* Sicherheit
+Nur in beaufsichtigtem Becken üben. Kurze Strecken bei unsicherer Atmung im standtiefen Bereich oder am Rand. Nicht hyperventilieren, nicht bewusst Luft anhalten, keine Unterwasser-Distanzübungen. Bei Luftnot sofort sicher zur Oberfläche/Rand bzw. aufstehen; bei Schmerzen, Schwindel oder zunehmenden Beschwerden abbrechen. Sanft abstossen, keine Flossen oder Handpaddel nötig.
+* Fehlerkorrektur
+Je Versuch nur einen Schwerpunkt wählen: Kopf ruhig, ausatmen, kleine Beine oder lockerer Arm. Bei wiederholtem Problem zur einfacheren Übung zurück.
+* Quellen
+- [[https://www.usms.org/fitness-and-training/guides/freestyle/body-position][U.S. Masters Swimming: Wasserlage]]
+- [[https://www.usms.org/fitness-and-training/guides/freestyle/breathing][U.S. Masters Swimming: Atmung]]
+- [[https://www.usms.org/fitness-and-training/guides/freestyle/kick][U.S. Masters Swimming: Beinschlag]]
+- [[https://www.swimming.org/justswim/improving-your-breathing-in-front-crawl/][Swim England: Atmung mit Video]]
