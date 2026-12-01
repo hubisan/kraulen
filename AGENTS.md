@@ -9,3 +9,5 @@
 - Öffentliche Ablage: keine persönlichen Gesundheitsdaten oder Diagnosen veröffentlichen. Bei Rückmeldungen nur freigegebene Trainingsdaten speichern; sensible Details privat halten.
 - naechstes-training.org ist führende Druckquelle. Tabelle mit vier Spalten (Minuten, Übung, Umfang, Hinweis) beibehalten. Org-Linktexte werden beim Druck übernommen. PDF aus dieser Datei erzeugen; A4, eine Seite, schwarz-weiss. Änderungen lokal testen, soweit möglich.
 - Änderungen nach Initialisierung über eigenen Zweig und Pull Request zur Prüfung vorlegen; nicht ungefragt zusammenführen.
+
+- Bei jeder Änderung von naechstes-training.org das PDF in druck/naechstes-training.pdf neu erzeugen, auf genau eine A4-Seite und Lesbarkeit prüfen und im selben Pull Request einchecken. Typst bevorzugen; falls nicht verfügbar, PDF mit Python erzeugen. Keine GitHub Actions erforderlich. Falls PDF-Erstellung oder Upload scheitert, offen melden und nicht als erledigt ausgeben.
